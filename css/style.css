@@ -56,7 +56,7 @@ body::before {
   z-index: -1;
   background:
     linear-gradient(rgba(11, 20, 28, 0.35), rgba(11, 20, 28, 0.35)),
-    url("wallpaper.webp") center / cover no-repeat;
+    url("../images/wallpaper.webp") center / cover no-repeat;
 }
 
 p {
