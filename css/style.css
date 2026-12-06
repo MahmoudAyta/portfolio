@@ -6,9 +6,9 @@
 
 :root {
   /* Icy greys (not light, not dark) */
-  --sidebar: #c5c8cb;
-  --card: #c5c8cb;
-  --chip: #b3c0ca;
+  --sidebar: #f4e7d2;
+  --card: #f4e7d2;
+  --chip: #f6e8d9;
   --line: #8fa0ad;
   --night: #0b141c;
 
@@ -19,9 +19,9 @@
   --on-wall-muted: #b6c4cf;
 
   /* Accents taken from the wallpaper's lava and sunset */
-  --ember: #825645;
-  --ember-dark: #761d00;
-  --glow: #ffa467;
+  --ember: #e16838;
+  --ember-dark: #683524;
+  --glow: hsl(24, 100%, 68%);
 
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
@@ -112,10 +112,10 @@ main {
   display: grid;
   gap: 72px;
   width: 100%;
-  max-width: 1040px;
+  max-width: 1160px;
   min-width: 0;
   margin: 0 auto;
-  padding: 56px 40px 80px;
+  padding: 56px clamp(24px, 4vw, 64px) 80px;
 }
 
 /* ---------- Sidebar (plain, no wallpaper) ---------- */
@@ -199,9 +199,8 @@ nav a.on {
 }
 
 .lede {
-  max-width: 34em;
   color: var(--ink);
-  font: 500 clamp(22px, 2.6vw, 28px) / 1.4 var(--display);
+  font: 500 clamp(16px, 1.9vw, 22px) / 1.4 var(--display);
   letter-spacing: -0.01em;
 }
 
@@ -210,7 +209,6 @@ nav a.on {
 }
 
 .about-text {
-  max-width: 40em;
   margin-top: 18px;
   color: var(--muted);
 }
@@ -514,28 +512,18 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  /* On phones the sidebar is just a header with the name and title */
   aside {
     position: static;
     height: auto;
-    gap: 20px;
-    padding: 40px 24px 24px;
+    padding: 28px 20px 20px;
     border-right: 0;
     border-bottom: 4px solid var(--ember);
   }
 
-  nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
-  }
-
-  nav a {
-    padding: 4px 0;
-    border-left: 0;
-  }
-
+  nav,
   .contact {
-    margin-top: 0;
+    display: none;
   }
 
   main {
